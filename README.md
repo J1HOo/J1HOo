@@ -1,13 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=J1HO&desc=Full-Stack%20Developer&descAlignY=62&descSize=20&fontSize=70&fontAlignY=40&color=0:2ebf91,100:8360c3&fontColor=ffffff&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=React+%C2%B7+TypeScript+%C2%B7+NestJS;Java+%C2%B7+Spring+Boot;Building+with+Claude+%26+Codex" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=J1HO&desc=Web%20Developer&descAlignY=62&descSize=20&fontSize=70&fontAlignY=40&color=0:2ebf91,100:8360c3&fontColor=ffffff&animation=fadeIn" />
 
 <br />
 
-<a href="https://velog.io/@smlobw/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog" /></a>
-<img src="https://komarev.com/ghpvc/?username=J1HOo&style=flat-square&color=8360c3&label=VIEWS" alt="Profile views" />
+<!-- <a href="https://velog.io/@smlobw/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog" /></a>
+<img src="https://komarev.com/ghpvc/?username=J1HOo&style=flat-square&color=8360c3&label=VIEWS" alt="Profile views" /> -->
 
 </div>
 
